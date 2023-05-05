@@ -7,3 +7,6 @@ These are namely, procedural generation techniques, and perhaps AI. The purpose 
 I start with the first exercise from [the graphics codex](https://graphicscodex.com/projects/cubes/index.html#warmup), but instead of all that custom engine nonsense, I'll rely on a tool that I know a bit better (at least, I like to think) which is Unity. Unity has a wrapper on OpenGL which allows generating graphics with it. I'll be using that to do the exercises in the graphics codex aforementioned.
 
 The first order of the journey is... to create a scene of primitive geometry using primitive graphics drawing calls. I already feel like quitting.
+
+This is the API's page: https://docs.unity3d.com/ScriptReference/GL.html
+
