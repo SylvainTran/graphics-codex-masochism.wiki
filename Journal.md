@@ -2,7 +2,7 @@
 
 I've been working for a nonprofit game studio for the past year (almost), and some of my responsibilities now encompass a bit more than my know-how of game development that I relied on like a crutch for the past few years. ALSO, I need to deepen my understanding of algorithms of data structures, and studying game development and graphics sounded more fun than leet code.
 
-These are namely, procedural generation techniques, and perhaps AI. The purpose of this repository is to document my exploration of the basics of cg (again, when the pressure of performance in courses is gone and far), and my travels deeper into the territories that lay beyond.
+These are namely, procedural generation techniques, and perhaps AI. The purpose of this repository is to document my exploration of the basics of cg (again, when the pressure of performance in courses is gone and far), and my travels deeper into the territories that lay beyond. I also intend to use ChatGPT to aid my in my learning process, as an experiment to see how much faster learning can be with it.
 
 I start with the first exercise from [the graphics codex](https://graphicscodex.com/projects/cubes/index.html#warmup), but instead of all that custom engine nonsense, I'll rely on a tool that I know a bit better (at least, I like to think) which is Unity. Unity has a wrapper on OpenGL which allows generating graphics with it. I'll be using that to do the exercises in the graphics codex aforementioned. Skipping the OpenGL stuff, I got started with a basic scene in a few minutes.
 
