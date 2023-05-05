@@ -8,7 +8,7 @@ I start with the first exercise from [the graphics codex](https://graphicscodex.
 
 The first order of the journey is... to create a scene of primitive geometry using primitive graphics drawing calls. I already feel like quitting.
 
-This is the API's page: https://docs.unity3d.com/ScriptReference/GL.html
+This is the page for the OpenGL in Unity (GL) API: https://docs.unity3d.com/ScriptReference/GL.html
 
 If one combined that with the C# Hot Reloading asset from the asset store, then life becomes much easier... as dealing with stuff in runtime without leaving playmode can be. No need to recompile - just rewrite code while Unity is playing the changes: [C# Hot Reloading Asset](https://assetstore.unity.com/packages/tools/utilities/hot-reload-edit-code-without-compiling-250972)
 
