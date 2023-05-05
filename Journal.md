@@ -3,3 +3,7 @@
 I've been working for a nonprofit game studio for the past year (almost), and some of my responsibilities now encompass a bit more than my know-how of game development that I relied on like a crutch for the past few years.
 
 These are namely, procedural generation techniques, and perhaps AI. The purpose of this repository is to document my exploration of the basics of cg (again, when the pressure of performance in courses is gone and far), and my travels deeper into the territories that lay beyond.
+
+I start with the first exercise from (the graphics codex)[https://graphicscodex.com/projects/cubes/index.html#warmup], but instead of all that custom engine nonsense, I'll rely on a tool that I know a bit better (at least, I like to think) which is Unity. Unity has a wrapper on OpenGL which allows generating graphics with it. I'll be using that to do the exercises in the graphics codex aforementioned.
+
+The first order of the journey is... to create a scene of primitive geometry using primitive graphics drawing calls. I already feel like quitting.
